@@ -55,7 +55,7 @@ const TabContent: React.FC<TabContentProps> = memo(
         <Container maxWidth="xl" disableGutters={isMobile}>
           {/* Dashboard */}
           <TabPanel value={tabIndex} index={0}>
-            <Box sx={{ px: 0 }}>
+            <Box sx={{ px: tabPadding }}>
               <Dashboard
                 inSpaceUsers={inSpaceUsers?.users ?? []}
                 handleReloadCurrentUsers={onReloadUsers}

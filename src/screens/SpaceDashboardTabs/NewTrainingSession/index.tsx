@@ -41,12 +41,14 @@ const NewTrainingSession = ({
   }
 
   return (
-    <Box>
-      {!isMobile && (
-        <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, mb: 3 }}>
-          Create New Training Session
-        </Typography>
-      )}
+    <Box sx={{ px: isMobile ? 2 : 0, py: isMobile ? 2 : 0 }}>
+      <Typography
+        variant={isMobile ? "h6" : "h5"}
+        gutterBottom
+        sx={{ fontWeight: 600, mb: isMobile ? 2 : 3 }}
+      >
+        Create New Training Session
+      </Typography>
 
       <Stack spacing={3}>
         <TrainingDetailsCard
