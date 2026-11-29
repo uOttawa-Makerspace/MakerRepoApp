@@ -11,6 +11,11 @@ $primary-orange-border: rgba(228, 71, 38, 0.3);
     max-width: 1400px;
     margin: 0 auto;
 
+    // Match the other tabs' 16px gutter on phones
+    @media (max-width: 768px) {
+        padding: 1rem;
+    }
+
     // Header
     .shifts-header {
         margin-bottom: 1.5rem;
@@ -715,11 +720,12 @@ $primary-orange-border: rgba(228, 71, 38, 0.3);
                 gap: 0.75rem;
 
                 .title-icon {
-                    font-size: 2rem;
+                    font-size: 1.75rem;
                 }
 
+                // Match MUI h5 used by the other tabs' headings
                 .title-text {
-                    font-size: 1.75rem;
+                    font-size: 1.5rem;
                 }
             }
 

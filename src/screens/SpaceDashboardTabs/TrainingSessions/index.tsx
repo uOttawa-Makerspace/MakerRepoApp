@@ -59,7 +59,7 @@ const TrainingSessions = ({
   const hasResults = filteredAndSortedSessions.length > 0;
 
   return (
-    <Box>
+    <Box sx={{ px: isMobile ? 2 : 0, py: isMobile ? 2 : 0 }}>
       {/* Header */}
       <Box sx={{ mb: 3 }}>
         <Typography
