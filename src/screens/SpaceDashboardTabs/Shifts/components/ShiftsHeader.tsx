@@ -1,4 +1,5 @@
 import React from "react";
+import { Typography } from "@mui/material";
 import { CalendarMonth, RefreshOutlined } from "@mui/icons-material";
 
 interface ShiftsHeaderProps {
@@ -13,7 +14,13 @@ const ShiftsHeader = React.memo(
       <div className="header-content">
         <div className="header-title">
           <CalendarMonth className="title-icon" />
-          <h2 className="title-text">My Shifts</h2>
+          <Typography
+            variant={isMobile ? "h6" : "h5"}
+            component="h2"
+            sx={{ fontWeight: 600 }}
+          >
+            My Shifts
+          </Typography>
         </div>
         <button
           className="refresh-btn"
