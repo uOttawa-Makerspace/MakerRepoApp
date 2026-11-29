@@ -1,4 +1,5 @@
 import React from "react";
+import { Box } from "@mui/material";
 import type { ShiftsProps } from "./types";
 import { useShifts } from "./hooks/useShifts";
 import { useMobileDetect } from "./hooks/useMobileDetect";
@@ -35,7 +36,7 @@ const Shifts: React.FC<ShiftsProps> = ({ reloadShifts, spaceId, currentUserId })
   const hasShifts = shifts.length > 0;
 
   return (
-    <div className="shifts-container">
+    <Box className="shifts-container" sx={{ px: { xs: 2, md: 0 }, py: { xs: 2, md: 0 } }}>
       <ShiftsHeader loading={loading} isMobile={isMobile} onRefresh={handleRefresh} />
 
       <div className="calendar-card">
@@ -75,7 +76,7 @@ const Shifts: React.FC<ShiftsProps> = ({ reloadShifts, spaceId, currentUserId })
           </>
         )}
       </div>
-    </div>
+    </Box>
   );
 };
 

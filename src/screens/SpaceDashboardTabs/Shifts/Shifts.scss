@@ -7,37 +7,8 @@ $primary-orange-lighter: rgba(228, 71, 38, 0.05);
 $primary-orange-border: rgba(228, 71, 38, 0.3);
 
 .shifts-container {
-    width: 100%;
-
-    @media (max-width: 899.95px) {
-        padding: 1rem;
-    }
-
     // Header
     .shifts-header {
-        margin-bottom: 1rem;
-
-        .header-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .header-title {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            flex: 1;
-            min-width: 0;
-
-            .title-icon {
-                font-size: 1.75rem;
-                color: $primary-orange;
-                flex-shrink: 0;
-            }
-        }
-
         .refresh-btn {
             display: flex;
             align-items: center;
@@ -704,16 +675,6 @@ $primary-orange-border: rgba(228, 71, 38, 0.3);
 @media (min-width: 769px) {
     .shifts-container {
         .shifts-header {
-            margin-bottom: 1.5rem;
-
-            .header-title {
-                gap: 0.75rem;
-
-                .title-icon {
-                    font-size: 1.75rem;
-                }
-            }
-
             .refresh-btn {
                 padding: 0.625rem 1.25rem;
                 font-size: 0.95rem;
