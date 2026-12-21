@@ -61,6 +61,7 @@
   - `NewTrainingSession`: Form for creating new training sessions.
   - `TrainingSessions`: Lists and manages training sessions.
   - `Shifts`: Displays the shifts schedule.
+    If the server cannot read a shift's stored repeat rule, `GET /api/v1/spaces/:id/shifts` answers 500 for the whole request; the tab then shows "Failed to load shifts. Please try again." with a Try Again button until the rule is fixed on the server.
 
 #### SpaceHours
 - **Description:** This screen displays the opening hours for different spaces.
